@@ -13,6 +13,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
   workflow on each push.
 - Licensed under PolyForm Noncommercial 1.0.0, copyright LiQiyeDev: free for any noncommercial use, commercial use
   needs a license from LiQiyeDev. Copies taken before stay CC0 1.0.
+- Ships botmaker-cli-all.jar of botmaker-cli 0.15.0.
 
 ### Added
 
