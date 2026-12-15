@@ -16,6 +16,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Ships botmaker-cli-all.jar of botmaker-cli 0.15.0.
 - Ships botmaker-cli-all.jar of botmaker-cli 0.16.0.
 - Ships botmaker-cli-all.jar of botmaker-cli 0.16.1.
+- Ships botmaker-cli-all.jar of botmaker-cli 0.16.2.
 
 ### Added
 
