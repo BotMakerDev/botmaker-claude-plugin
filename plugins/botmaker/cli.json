@@ -1,5 +1,5 @@
 {
-  "version": "0.16.2",
-  "url": "https://jitpack.io/com/github/BotMakerDev/botmaker-cli/v0.16.2/botmaker-cli-v0.16.2-all.jar",
-  "sha256": "81f851e33b774bdbf1068b6ab716a9f3ea3861f76aa5b80d903b058248cd64b7"
+  "version": "0.17.0",
+  "url": "https://github.com/BotMakerDev/botmaker-cli/releases/download/v0.17.0/botmaker-cli-all.jar",
+  "sha256": "aec056a3487ee301aade932e2f0aca3c1dd6fc893dcd3500530da01cb2b29479"
 }
